@@ -8,3 +8,4 @@ Thumbs.db
 _convert_report.json
 *.jpg
 !docs/**/*.jpg
+_user_meta.json
